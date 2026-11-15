@@ -1,0 +1,8 @@
+// This configuration file allows you to pass permanent command line arguments to VS Code.
+// NOTE: Changing this file requires a restart of VS Code.
+{
+	// Electron picks its secret store from XDG_CURRENT_DESKTOP and does not
+	// recognise niri, so it falls back to weak "basic" encryption. Force
+	// libsecret so gnome-keyring is used.
+	"password-store": "gnome-libsecret"
+}
