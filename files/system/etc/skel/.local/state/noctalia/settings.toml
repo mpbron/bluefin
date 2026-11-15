@@ -53,3 +53,22 @@ wallpaper_scheme = "m3-monochrome"
 [widget.spacer_2]
 length = 112
 type = "spacer"
+
+# Lock after 5 minutes of inactivity, turn the screens off after 10.
+# Handled by noctalia itself (ext-idle-notify), so no swayidle is needed.
+# Settings > Idle in noctalia shows/edits these; all are off by default.
+[idle.behavior.lock]
+action = "lock"
+enabled = true
+timeout = 300.0
+
+[idle.behavior.screen-off]
+action = "screen_off"
+enabled = true
+timeout = 600.0
+
+# Brightness control for external monitors over DDC/CI (laptop panels keep
+# using the backlight). Needs ddcutil + i2c access, which the ddcutil RPM
+# grants the logged-in user via its udev uaccess rule.
+[brightness]
+enable_ddcutil = true
