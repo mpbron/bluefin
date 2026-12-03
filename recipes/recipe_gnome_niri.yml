@@ -24,6 +24,7 @@ modules:
         - zeno/scrcpy
     install:
       packages:
+        - freerdp
         - onedrive
         - pavucontrol
         - neovim
